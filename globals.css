@@ -1,0 +1,72 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: #f2f5ef;
+  color: #172317;
+  font-family: Arial, Helvetica, sans-serif;
+}
+button, input { font: inherit; }
+.page { max-width: 1120px; margin: 0 auto; padding: 38px 24px 24px; }
+.header { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; }
+.brandMark {
+  width: 54px; height: 54px; display: grid; place-items: center;
+  border-radius: 16px; background: #176d2b; color: #ffdf25;
+  font-size: 29px; font-weight: 900; border: 3px solid #f4d51f;
+}
+.eyebrow { margin: 0 0 5px; color: #26763b; font-size: 11px; font-weight: 800; letter-spacing: 1.7px; }
+h1 { margin: 0; font-size: clamp(23px, 4vw, 34px); letter-spacing: -1px; }
+.subtitle { margin: 7px 0 0; color: #69766a; font-size: 14px; }
+.layout { display: grid; grid-template-columns: 350px minmax(0, 1fr); gap: 28px; align-items: start; }
+.panel, .previewSection {
+  background: white; border: 1px solid #e2e9df; border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(24, 59, 27, .06);
+}
+.formPanel { padding: 25px; display: flex; flex-direction: column; gap: 13px; }
+.step { color: #38834a; font-size: 10px; font-weight: 900; letter-spacing: 1.6px; }
+h2 { margin: 6px 0 5px; font-size: 21px; }
+.muted { margin: 0 0 8px; color: #738073; font-size: 13px; line-height: 1.5; }
+label:not(.uploadBox) { font-size: 12px; font-weight: 800; margin-top: 5px; }
+input[type="text"] {
+  width: 100%; border: 1px solid #d9e2d7; border-radius: 10px;
+  padding: 13px 12px; outline: none; background: #fbfcfa;
+}
+input[type="text"]:focus { border-color: #27813a; box-shadow: 0 0 0 3px #27813a18; }
+.uploadBox {
+  border: 1.5px dashed #a9c6a9; border-radius: 13px; padding: 20px 12px;
+  display: flex; flex-direction: column; align-items: center; gap: 7px;
+  background: #f8fbf6; cursor: pointer; text-align: center;
+}
+.uploadBox:hover { background: #f0f7ed; border-color: #398a43; }
+.uploadBox input { display: none; }
+.uploadIcon { width: 34px; height: 34px; border-radius: 50%; background: #e4f0df; color: #247738; display: grid; place-items: center; font-size: 25px; }
+.uploadBox strong { font-size: 13px; }
+.uploadBox small { color: #7b8879; font-size: 11px; }
+.photoStatus { color: #207b37; font-size: 12px; font-weight: 700; }
+.tip { display: flex; flex-direction: column; gap: 5px; padding: 12px; border-radius: 10px; background: #f5f8ef; color: #697665; font-size: 11px; line-height: 1.45; }
+.tip strong { color: #315b2f; font-size: 12px; }
+.primaryButton, .secondaryButton {
+  border: 0; border-radius: 11px; padding: 14px; font-weight: 800; cursor: pointer;
+}
+.primaryButton { background: #176c2b; color: white; margin-top: 5px; }
+.primaryButton:hover { background: #105622; }
+.secondaryButton { background: #eaf2e6; color: #205c2d; }
+.secondaryButton:hover { background: #dcebd7; }
+.privacy { margin: 0; color: #879184; font-size: 10px; line-height: 1.5; text-align: center; }
+.error { margin: 0; color: #b42318; background: #fff0ee; border-radius: 8px; padding: 9px; font-size: 12px; line-height: 1.4; }
+.previewSection { padding: 22px; }
+.previewHeading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.previewHeading h2 { margin-bottom: 0; }
+.live { display: inline-flex; align-items: center; gap: 6px; color: #28743a; font-size: 10px; font-weight: 900; letter-spacing: 1px; }
+.live i { width: 7px; height: 7px; border-radius: 50%; background: #35a64d; box-shadow: 0 0 0 4px #35a64d20; }
+.previewFrame { max-width: 570px; margin: 0 auto; padding: 10px; background: #f0f3ed; border-radius: 14px; }
+canvas { display: block; width: 100%; height: auto; border-radius: 5px; }
+.previewNote { text-align: center; color: #879184; font-size: 11px; margin: 13px 0 0; }
+footer { padding: 25px 0 5px; text-align: center; color: #899386; font-size: 11px; }
+@media (max-width: 760px) {
+  .page { padding: 23px 14px 18px; }
+  .layout { grid-template-columns: 1fr; gap: 17px; }
+  .formPanel { padding: 20px; }
+  .previewSection { padding: 15px; }
+  .header { margin-bottom: 22px; }
+}
